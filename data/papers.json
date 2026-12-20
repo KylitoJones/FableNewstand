@@ -1,7 +1,7 @@
 {
- "generated": "2026-12-19T11:19:02-07:00",
- "date": "2026-12-19",
- "count": 1188,
+ "generated": "2026-12-20T11:22:53-07:00",
+ "date": "2026-12-20",
+ "count": 1192,
  "papers": [
   {
    "uid": "kk:us/ny_daily_news",
@@ -12,23 +12,13 @@
    "state": null,
    "region": "us",
    "img": null,
-   "ok": "2026-12-19"
+   "ok": "2026-12-20"
   },
   {
-   "uid": "fp:east-bay-times",
+   "uid": "fp:detroit-free-press",
    "source": "fp",
-   "id": "east-bay-times",
-   "name": "East Bay Times    Dec 18",
-   "country": "United States",
-   "state": null,
-   "region": "us",
-   "img": null
-  },
-  {
-   "uid": "fp:el-nuevo-herald",
-   "source": "fp",
-   "id": "el-nuevo-herald",
-   "name": "El Nuevo Herald    Dec 18",
+   "id": "detroit-free-press",
+   "name": "Detroit Free Press    Dec 19",
    "country": "United States",
    "state": null,
    "region": "us",
@@ -45,26 +35,6 @@
    "img": "https://www.frontpages.com/g/2026/10/20/forbes-070954r3p.webp.jpg"
   },
   {
-   "uid": "fp:fort-worth-star-telegram",
-   "source": "fp",
-   "id": "fort-worth-star-telegram",
-   "name": "Fort Worth Star-Telegram    Dec 18",
-   "country": "United States",
-   "state": null,
-   "region": "us",
-   "img": null
-  },
-  {
-   "uid": "fp:miami-herald",
-   "source": "fp",
-   "id": "miami-herald",
-   "name": "Miami Herald    Dec 18",
-   "country": "United States",
-   "state": null,
-   "region": "us",
-   "img": null
-  },
-  {
    "uid": "fp:new-york-magazine",
    "source": "fp",
    "id": "new-york-magazine",
@@ -73,6 +43,16 @@
    "state": null,
    "region": "us",
    "img": "https://www.frontpages.com/g/2026/12/15/new-york-magazine-072434999.webp.jpg"
+  },
+  {
+   "uid": "fp:newsday",
+   "source": "fp",
+   "id": "newsday",
+   "name": "Newsday    Dec 19",
+   "country": "United States",
+   "state": null,
+   "region": "us",
+   "img": null
   },
   {
    "uid": "fp:newsweek",
@@ -113,7 +93,7 @@
    "state": null,
    "region": "us",
    "img": null,
-   "ok": "2026-12-19"
+   "ok": "2026-12-20"
   },
   {
    "uid": "fp:sports-illustrated",
@@ -136,36 +116,6 @@
    "img": "https://www.frontpages.com/g/2026/12/08/the-atlantic-050819zvr.webp.jpg"
   },
   {
-   "uid": "fp:the-charlotte-observer",
-   "source": "fp",
-   "id": "the-charlotte-observer",
-   "name": "The Charlotte Observer    Dec 18",
-   "country": "United States",
-   "state": null,
-   "region": "us",
-   "img": null
-  },
-  {
-   "uid": "fp:the-kansas-city-star",
-   "source": "fp",
-   "id": "the-kansas-city-star",
-   "name": "The Kansas City Star    Dec 18",
-   "country": "United States",
-   "state": null,
-   "region": "us",
-   "img": null
-  },
-  {
-   "uid": "fp:the-mercury-news",
-   "source": "fp",
-   "id": "the-mercury-news",
-   "name": "The Mercury News    Dec 18",
-   "country": "United States",
-   "state": null,
-   "region": "us",
-   "img": null
-  },
-  {
    "uid": "fp:the-new-yorker",
    "source": "fp",
    "id": "the-new-yorker",
@@ -174,16 +124,6 @@
    "state": null,
    "region": "us",
    "img": "https://www.frontpages.com/g/2026/12/15/the-new-yorker-071207wkf.webp.jpg"
-  },
-  {
-   "uid": "fp:the-sacramento-bee",
-   "source": "fp",
-   "id": "the-sacramento-bee",
-   "name": "The Sacramento Bee    Dec 18",
-   "country": "United States",
-   "state": null,
-   "region": "us",
-   "img": null
   },
   {
    "uid": "ff:wsj",
@@ -224,7 +164,7 @@
    "state": null,
    "region": "us",
    "img": null,
-   "ok": "2026-12-19"
+   "ok": "2026-12-20"
   },
   {
    "uid": "ff:usat",
@@ -4927,6 +4867,16 @@
    "img": null
   },
   {
+   "uid": "fp:calgary-herald",
+   "source": "fp",
+   "id": "calgary-herald",
+   "name": "Calgary Herald    Dec 19",
+   "country": "Canada",
+   "state": null,
+   "region": "canada",
+   "img": null
+  },
+  {
    "uid": "fp:corriere-canadese",
    "source": "fp",
    "id": "corriere-canadese",
@@ -4941,6 +4891,16 @@
    "source": "ff",
    "id": "can_ej",
    "name": "Edmonton Journal",
+   "country": "Canada",
+   "state": null,
+   "region": "canada",
+   "img": null
+  },
+  {
+   "uid": "fp:edmonton-journal",
+   "source": "fp",
+   "id": "edmonton-journal",
+   "name": "Edmonton Journal    Dec 19",
    "country": "Canada",
    "state": null,
    "region": "canada",
@@ -4977,6 +4937,16 @@
    "img": null
   },
   {
+   "uid": "fp:le-journal-de-montreal",
+   "source": "fp",
+   "id": "le-journal-de-montreal",
+   "name": "Le Journal de Montr\u00e9al    Dec 19",
+   "country": "Canada",
+   "state": null,
+   "region": "canada",
+   "img": null
+  },
+  {
    "uid": "ff:can_mg",
    "source": "ff",
    "id": "can_mg",
@@ -5000,7 +4970,7 @@
    "uid": "fp:national-post",
    "source": "fp",
    "id": "national-post",
-   "name": "National Post | The Post",
+   "name": "National Post | The Post    Dec 19",
    "country": "Canada",
    "state": null,
    "region": "canada",
@@ -5010,7 +4980,7 @@
    "uid": "fp:ottawa-citizen",
    "source": "fp",
    "id": "ottawa-citizen",
-   "name": "Ottawa Citizen",
+   "name": "Ottawa Citizen    Dec 19",
    "country": "Canada",
    "state": null,
    "region": "canada",
@@ -5045,13 +5015,13 @@
    "state": null,
    "region": "canada",
    "img": null,
-   "ok": "2026-12-19"
+   "ok": "2026-12-20"
   },
   {
    "uid": "fp:the-gazette-montreal",
    "source": "fp",
    "id": "the-gazette-montreal",
-   "name": "The Gazette (Montreal)",
+   "name": "The Gazette (Montreal)    Dec 19",
    "country": "Canada",
    "state": null,
    "region": "canada",
@@ -5062,6 +5032,16 @@
    "source": "ff",
    "id": "can_tgam",
    "name": "The Globe and Mail",
+   "country": "Canada",
+   "state": null,
+   "region": "canada",
+   "img": null
+  },
+  {
+   "uid": "fp:the-globe-and-mail",
+   "source": "fp",
+   "id": "the-globe-and-mail",
+   "name": "The Globe and Mail    Dec 19",
    "country": "Canada",
    "state": null,
    "region": "canada",
@@ -5092,16 +5072,6 @@
    "source": "ff",
    "id": "can_tp",
    "name": "The Province",
-   "country": "Canada",
-   "state": null,
-   "region": "canada",
-   "img": null
-  },
-  {
-   "uid": "fp:the-province",
-   "source": "fp",
-   "id": "the-province",
-   "name": "The Province    Dec 18",
    "country": "Canada",
    "state": null,
    "region": "canada",
@@ -5148,10 +5118,30 @@
    "img": null
   },
   {
+   "uid": "fp:vancouver-sun",
+   "source": "fp",
+   "id": "vancouver-sun",
+   "name": "Vancouver Sun    Dec 19",
+   "country": "Canada",
+   "state": null,
+   "region": "canada",
+   "img": null
+  },
+  {
    "uid": "ff:can_wfp",
    "source": "ff",
    "id": "can_wfp",
    "name": "Winnipeg Free Press",
+   "country": "Canada",
+   "state": null,
+   "region": "canada",
+   "img": null
+  },
+  {
+   "uid": "fp:winnipeg-free-press",
+   "source": "fp",
+   "id": "winnipeg-free-press",
+   "name": "Winnipeg Free Press    Dec 19",
    "country": "Canada",
    "state": null,
    "region": "canada",
@@ -5166,18 +5156,7 @@
    "state": null,
    "region": "mexico",
    "img": null,
-   "ok": "2026-12-19"
-  },
-  {
-   "uid": "kk:mx/mx_correo_gto",
-   "source": "kk",
-   "id": "mx/mx_correo_gto",
-   "name": "Correo - El diario del Estado de Guanajuato",
-   "country": "Mexico",
-   "state": null,
-   "region": "mexico",
-   "img": null,
-   "ok": "2026-12-15"
+   "ok": "2026-12-20"
   },
   {
    "uid": "ff:mex_ddy",
@@ -5198,18 +5177,7 @@
    "state": null,
    "region": "mexico",
    "img": null,
-   "ok": "2026-12-19"
-  },
-  {
-   "uid": "kk:mx/mx_debate_mochis",
-   "source": "kk",
-   "id": "mx/mx_debate_mochis",
-   "name": "El Debate de Los Mochis",
-   "country": "Mexico",
-   "state": null,
-   "region": "mexico",
-   "img": null,
-   "ok": "2026-12-15"
+   "ok": "2026-12-20"
   },
   {
    "uid": "fp:el-diario-de-juarez",
@@ -5230,7 +5198,7 @@
    "state": null,
    "region": "mexico",
    "img": null,
-   "ok": "2026-12-19"
+   "ok": "2026-12-20"
   },
   {
    "uid": "fp:el-economista-mexico",
@@ -5251,7 +5219,7 @@
    "state": null,
    "region": "mexico",
    "img": null,
-   "ok": "2026-12-19"
+   "ok": "2026-12-20"
   },
   {
    "uid": "fp:el-financiero-mexico",
@@ -5282,7 +5250,7 @@
    "state": null,
    "region": "mexico",
    "img": null,
-   "ok": "2026-12-19"
+   "ok": "2026-12-20"
   },
   {
    "uid": "ff:mex_inf",
@@ -5303,7 +5271,7 @@
    "state": null,
    "region": "mexico",
    "img": null,
-   "ok": "2026-12-19"
+   "ok": "2026-12-20"
   },
   {
    "uid": "fp:el-sol-de-mexico",
@@ -5324,7 +5292,7 @@
    "state": null,
    "region": "mexico",
    "img": null,
-   "ok": "2026-12-19"
+   "ok": "2026-12-20"
   },
   {
    "uid": "kk:mx/mx_sol_sinaloa",
@@ -5376,7 +5344,7 @@
    "state": null,
    "region": "mexico",
    "img": null,
-   "ok": "2026-12-19"
+   "ok": "2026-12-20"
   },
   {
    "uid": "kk:mx/mx_frontera",
@@ -5387,7 +5355,7 @@
    "state": null,
    "region": "mexico",
    "img": null,
-   "ok": "2026-12-19"
+   "ok": "2026-12-20"
   },
   {
    "uid": "kk:mx/mx_cronica_baja_cal",
@@ -5398,7 +5366,7 @@
    "state": null,
    "region": "mexico",
    "img": null,
-   "ok": "2026-12-19"
+   "ok": "2026-12-20"
   },
   {
    "uid": "fp:la-jornada",
@@ -5419,7 +5387,7 @@
    "state": null,
    "region": "mexico",
    "img": null,
-   "ok": "2026-12-19"
+   "ok": "2026-12-20"
   },
   {
    "uid": "kk:mx/mx_razon",
@@ -5430,7 +5398,7 @@
    "state": null,
    "region": "mexico",
    "img": null,
-   "ok": "2026-12-19"
+   "ok": "2026-12-20"
   },
   {
    "uid": "ff:mex_lrdm",
@@ -5443,10 +5411,21 @@
    "img": null
   },
   {
+   "uid": "kk:mx/mx_milenio",
+   "source": "kk",
+   "id": "mx/mx_milenio",
+   "name": "Milenio",
+   "country": "Mexico",
+   "state": null,
+   "region": "mexico",
+   "img": null,
+   "ok": "2026-12-20"
+  },
+  {
    "uid": "fp:milenio",
    "source": "fp",
    "id": "milenio",
-   "name": "Milenio",
+   "name": "Milenio    Dec 19",
    "country": "Mexico",
    "state": null,
    "region": "mexico",
@@ -5461,7 +5440,7 @@
    "state": null,
    "region": "mexico",
    "img": null,
-   "ok": "2026-12-19"
+   "ok": "2026-12-20"
   },
   {
    "uid": "kk:mx/mx_milenio_leon",
@@ -5472,7 +5451,7 @@
    "state": null,
    "region": "mexico",
    "img": null,
-   "ok": "2026-12-19"
+   "ok": "2026-12-20"
   },
   {
    "uid": "kk:mx/mx_milenio_monterrey",
@@ -5483,7 +5462,7 @@
    "state": null,
    "region": "mexico",
    "img": null,
-   "ok": "2026-12-19"
+   "ok": "2026-12-20"
   },
   {
    "uid": "kk:mx/mx_milenio_puebla",
@@ -5494,7 +5473,7 @@
    "state": null,
    "region": "mexico",
    "img": null,
-   "ok": "2026-12-19"
+   "ok": "2026-12-20"
   },
   {
    "uid": "ff:mex_mil",
@@ -5647,6 +5626,16 @@
    "img": null
   },
   {
+   "uid": "fp:der-standard",
+   "source": "fp",
+   "id": "der-standard",
+   "name": "Der Standard    Dec 19",
+   "country": "Austria",
+   "state": null,
+   "region": "weurope",
+   "img": null
+  },
+  {
    "uid": "fp:die-presse",
    "source": "fp",
    "id": "die-presse",
@@ -5710,7 +5699,7 @@
    "uid": "fp:oesterreich",
    "source": "fp",
    "id": "oesterreich",
-   "name": "\u00d6sterreich",
+   "name": "\u00d6sterreich    Dec 19",
    "country": "Austria",
    "state": null,
    "region": "weurope",
@@ -5721,6 +5710,16 @@
    "source": "ff",
    "id": "bel_dm",
    "name": "De Morgen",
+   "country": "Belgium",
+   "state": null,
+   "region": "weurope",
+   "img": null
+  },
+  {
+   "uid": "fp:de-morgen",
+   "source": "fp",
+   "id": "de-morgen",
+   "name": "De Morgen    Dec 19",
    "country": "Belgium",
    "state": null,
    "region": "weurope",
@@ -5810,7 +5809,7 @@
    "uid": "fp:hufvudstadsbladet",
    "source": "fp",
    "id": "hufvudstadsbladet",
-   "name": "Hufvudstadsbladet    Dec 18",
+   "name": "Hufvudstadsbladet",
    "country": "Finland",
    "state": null,
    "region": "weurope",
@@ -5835,7 +5834,7 @@
    "state": null,
    "region": "weurope",
    "img": null,
-   "ok": "2026-12-19"
+   "ok": "2026-12-20"
   },
   {
    "uid": "kk:fr/centre_presse",
@@ -5846,7 +5845,7 @@
    "state": null,
    "region": "weurope",
    "img": null,
-   "ok": "2026-12-19"
+   "ok": "2026-12-20"
   },
   {
    "uid": "kk:fr/charentelibre",
@@ -5857,7 +5856,7 @@
    "state": null,
    "region": "weurope",
    "img": null,
-   "ok": "2026-12-19"
+   "ok": "2026-12-20"
   },
   {
    "uid": "fp:corse-matin",
@@ -5878,7 +5877,7 @@
    "state": null,
    "region": "weurope",
    "img": null,
-   "ok": "2026-12-19"
+   "ok": "2026-12-20"
   },
   {
    "uid": "fp:entreprise-le-parisien",
@@ -5910,7 +5909,7 @@
    "state": null,
    "region": "weurope",
    "img": null,
-   "ok": "2026-12-19"
+   "ok": "2026-12-20"
   },
   {
    "uid": "kk:fr/ardennais",
@@ -5921,7 +5920,7 @@
    "state": null,
    "region": "weurope",
    "img": null,
-   "ok": "2026-12-19"
+   "ok": "2026-12-20"
   },
   {
    "uid": "kk:fr/echo",
@@ -5932,7 +5931,7 @@
    "state": null,
    "region": "weurope",
    "img": null,
-   "ok": "2026-12-19"
+   "ok": "2026-12-20"
   },
   {
    "uid": "kk:fr/echorepublicain",
@@ -5943,7 +5942,7 @@
    "state": null,
    "region": "weurope",
    "img": null,
-   "ok": "2026-12-19"
+   "ok": "2026-12-20"
   },
   {
    "uid": "kk:fr/eclairpyrenees",
@@ -5954,7 +5953,7 @@
    "state": null,
    "region": "weurope",
    "img": null,
-   "ok": "2026-12-19"
+   "ok": "2026-12-20"
   },
   {
    "uid": "fp:l-equipe",
@@ -5975,7 +5974,7 @@
    "state": null,
    "region": "weurope",
    "img": null,
-   "ok": "2026-12-19"
+   "ok": "2026-12-20"
   },
   {
    "uid": "kk:fr/estrepublicain",
@@ -5986,7 +5985,7 @@
    "state": null,
    "region": "weurope",
    "img": null,
-   "ok": "2026-12-19"
+   "ok": "2026-12-20"
   },
   {
    "uid": "kk:fr/l_express",
@@ -6008,7 +6007,7 @@
    "state": null,
    "region": "weurope",
    "img": null,
-   "ok": "2026-12-19"
+   "ok": "2026-12-20"
   },
   {
    "uid": "kk:fr/lyonnerepublicaine",
@@ -6019,7 +6018,7 @@
    "state": null,
    "region": "weurope",
    "img": null,
-   "ok": "2026-12-19"
+   "ok": "2026-12-20"
   },
   {
    "uid": "fp:la-croix",
@@ -6040,7 +6039,7 @@
    "state": null,
    "region": "weurope",
    "img": null,
-   "ok": "2026-12-19"
+   "ok": "2026-12-20"
   },
   {
    "uid": "kk:fr/marseillaise",
@@ -6051,7 +6050,7 @@
    "state": null,
    "region": "weurope",
    "img": null,
-   "ok": "2026-12-19"
+   "ok": "2026-12-20"
   },
   {
    "uid": "kk:fr/montagne",
@@ -6062,7 +6061,7 @@
    "state": null,
    "region": "weurope",
    "img": null,
-   "ok": "2026-12-19"
+   "ok": "2026-12-20"
   },
   {
    "uid": "kk:fr/nouvellerepublique",
@@ -6073,7 +6072,7 @@
    "state": null,
    "region": "weurope",
    "img": null,
-   "ok": "2026-12-19"
+   "ok": "2026-12-20"
   },
   {
    "uid": "kk:fr/provence",
@@ -6084,7 +6083,7 @@
    "state": null,
    "region": "weurope",
    "img": null,
-   "ok": "2026-12-19"
+   "ok": "2026-12-20"
   },
   {
    "uid": "kk:fr/republiquepyrenees",
@@ -6095,7 +6094,7 @@
    "state": null,
    "region": "weurope",
    "img": null,
-   "ok": "2026-12-19"
+   "ok": "2026-12-20"
   },
   {
    "uid": "fp:la-tribune",
@@ -6116,7 +6115,7 @@
    "state": null,
    "region": "weurope",
    "img": null,
-   "ok": "2026-12-19"
+   "ok": "2026-12-20"
   },
   {
    "uid": "kk:fr/bienpublic",
@@ -6127,7 +6126,7 @@
    "state": null,
    "region": "weurope",
    "img": null,
-   "ok": "2026-12-19"
+   "ok": "2026-12-20"
   },
   {
    "uid": "kk:fr/courrierouest",
@@ -6138,7 +6137,7 @@
    "state": null,
    "region": "weurope",
    "img": null,
-   "ok": "2026-12-19"
+   "ok": "2026-12-20"
   },
   {
    "uid": "kk:fr/dauphine",
@@ -6149,7 +6148,7 @@
    "state": null,
    "region": "weurope",
    "img": null,
-   "ok": "2026-12-19"
+   "ok": "2026-12-20"
   },
   {
    "uid": "fp:le-figaro",
@@ -6180,7 +6179,7 @@
    "state": null,
    "region": "weurope",
    "img": null,
-   "ok": "2026-12-19"
+   "ok": "2026-12-20"
   },
   {
    "uid": "kk:fr/journal_centre",
@@ -6191,7 +6190,7 @@
    "state": null,
    "region": "weurope",
    "img": null,
-   "ok": "2026-12-19"
+   "ok": "2026-12-20"
   },
   {
    "uid": "kk:fr/mainelibre",
@@ -6202,13 +6201,13 @@
    "state": null,
    "region": "weurope",
    "img": null,
-   "ok": "2026-12-19"
+   "ok": "2026-12-20"
   },
   {
    "uid": "fp:le-monde",
    "source": "fp",
    "id": "le-monde",
-   "name": "Le Monde    Dec 21",
+   "name": "Le Monde",
    "country": "France",
    "state": null,
    "region": "weurope",
@@ -6263,7 +6262,7 @@
    "state": null,
    "region": "weurope",
    "img": null,
-   "ok": "2026-12-19"
+   "ok": "2026-12-20"
   },
   {
    "uid": "fp:le-point",
@@ -6284,7 +6283,7 @@
    "state": null,
    "region": "weurope",
    "img": null,
-   "ok": "2026-12-19"
+   "ok": "2026-12-20"
   },
   {
    "uid": "kk:fr/republicainlorrain",
@@ -6295,7 +6294,7 @@
    "state": null,
    "region": "weurope",
    "img": null,
-   "ok": "2026-12-19"
+   "ok": "2026-12-20"
   },
   {
    "uid": "kk:fr/dna",
@@ -6306,7 +6305,7 @@
    "state": null,
    "region": "weurope",
    "img": null,
-   "ok": "2026-12-19"
+   "ok": "2026-12-20"
   },
   {
    "uid": "fp:les-echos",
@@ -6337,7 +6336,7 @@
    "state": null,
    "region": "weurope",
    "img": null,
-   "ok": "2026-12-19"
+   "ok": "2026-12-20"
   },
   {
    "uid": "kk:fr/midilibre",
@@ -6348,7 +6347,7 @@
    "state": null,
    "region": "weurope",
    "img": null,
-   "ok": "2026-12-19"
+   "ok": "2026-12-20"
   },
   {
    "uid": "kk:fr/nicematin",
@@ -6359,7 +6358,7 @@
    "state": null,
    "region": "weurope",
    "img": null,
-   "ok": "2026-12-19"
+   "ok": "2026-12-20"
   },
   {
    "uid": "kk:fr/nordeclair",
@@ -6370,13 +6369,24 @@
    "state": null,
    "region": "weurope",
    "img": null,
-   "ok": "2026-12-19"
+   "ok": "2026-12-20"
+  },
+  {
+   "uid": "kk:fr/ouestfrance",
+   "source": "kk",
+   "id": "fr/ouestfrance",
+   "name": "Ouest France",
+   "country": "France",
+   "state": null,
+   "region": "weurope",
+   "img": null,
+   "ok": "2026-12-20"
   },
   {
    "uid": "fp:ouest-france",
    "source": "fp",
    "id": "ouest-france",
-   "name": "Ouest France",
+   "name": "Ouest France    Dec 19",
    "country": "France",
    "state": null,
    "region": "weurope",
@@ -6391,7 +6401,7 @@
    "state": null,
    "region": "weurope",
    "img": null,
-   "ok": "2026-12-19"
+   "ok": "2026-12-20"
   },
   {
    "uid": "kk:fr/progresfecamp",
@@ -6402,7 +6412,7 @@
    "state": null,
    "region": "weurope",
    "img": null,
-   "ok": "2026-12-19"
+   "ok": "2026-12-20"
   },
   {
    "uid": "kk:fr/sudouest",
@@ -6413,7 +6423,7 @@
    "state": null,
    "region": "weurope",
    "img": null,
-   "ok": "2026-12-19"
+   "ok": "2026-12-20"
   },
   {
    "uid": "kk:fr/telegramme",
@@ -6424,7 +6434,7 @@
    "state": null,
    "region": "weurope",
    "img": null,
-   "ok": "2026-12-19"
+   "ok": "2026-12-20"
   },
   {
    "uid": "kk:fr/varmatin",
@@ -6435,7 +6445,7 @@
    "state": null,
    "region": "weurope",
    "img": null,
-   "ok": "2026-12-19"
+   "ok": "2026-12-20"
   },
   {
    "uid": "kk:fr/vosges",
@@ -6446,7 +6456,7 @@
    "state": null,
    "region": "weurope",
    "img": null,
-   "ok": "2026-12-19"
+   "ok": "2026-12-20"
   },
   {
    "uid": "fp:economie-le-parisien",
@@ -6472,7 +6482,7 @@
    "uid": "fp:bild",
    "source": "fp",
    "id": "bild",
-   "name": "Bild",
+   "name": "Bild    Dec 19",
    "country": "Germany",
    "state": null,
    "region": "weurope",
@@ -6527,13 +6537,13 @@
    "state": null,
    "region": "weurope",
    "img": null,
-   "ok": "2026-12-19"
+   "ok": "2026-12-20"
   },
   {
    "uid": "fp:die-welt",
    "source": "fp",
    "id": "die-welt",
-   "name": "Die Welt    Dec 18",
+   "name": "Die Welt    tomorrow's",
    "country": "Germany",
    "state": null,
    "region": "weurope",
@@ -6658,13 +6668,13 @@
    "state": null,
    "region": "weurope",
    "img": null,
-   "ok": "2026-12-19"
+   "ok": "2026-12-20"
   },
   {
    "uid": "fp:suddeutsche-zeitung",
    "source": "fp",
    "id": "suddeutsche-zeitung",
-   "name": "S\u00fcddeutsche Zeitung",
+   "name": "S\u00fcddeutsche Zeitung    tomorrow's",
    "country": "Germany",
    "state": null,
    "region": "weurope",
@@ -6714,7 +6724,7 @@
    "uid": "fp:naftemporiki",
    "source": "fp",
    "id": "naftemporiki",
-   "name": "Naftemporiki",
+   "name": "Naftemporiki    Dec 19",
    "country": "Greece",
    "state": null,
    "region": "weurope",
@@ -6814,7 +6824,7 @@
    "uid": "fp:irish-daily-star",
    "source": "fp",
    "id": "irish-daily-star",
-   "name": "Irish Daily Star",
+   "name": "Irish Daily Star    Dec 19",
    "country": "Ireland",
    "state": null,
    "region": "weurope",
@@ -6859,7 +6869,7 @@
    "state": null,
    "region": "weurope",
    "img": null,
-   "ok": "2026-12-19"
+   "ok": "2026-12-20"
   },
   {
    "uid": "fp:irish-mail-on-sunday",
@@ -6995,7 +7005,7 @@
    "uid": "fp:the-herald-ireland",
    "source": "fp",
    "id": "the-herald-ireland",
-   "name": "The Herald | Ireland",
+   "name": "The Herald | Ireland    Dec 19",
    "country": "Ireland",
    "state": null,
    "region": "weurope",
@@ -7080,7 +7090,7 @@
    "state": null,
    "region": "weurope",
    "img": null,
-   "ok": "2026-12-19"
+   "ok": "2026-12-20"
   },
   {
    "uid": "fp:prima-pagina-corriere-della-sera",
@@ -7101,7 +7111,7 @@
    "state": null,
    "region": "weurope",
    "img": null,
-   "ok": "2026-12-19"
+   "ok": "2026-12-20"
   },
   {
    "uid": "fp:prima-pagina-domani",
@@ -7242,7 +7252,7 @@
    "state": null,
    "region": "weurope",
    "img": null,
-   "ok": "2026-12-19"
+   "ok": "2026-12-20"
   },
   {
    "uid": "fp:prima-pagina-il-sole-24-ore",
@@ -7344,7 +7354,7 @@
    "state": null,
    "region": "weurope",
    "img": null,
-   "ok": "2026-12-19"
+   "ok": "2026-12-20"
   },
   {
    "uid": "kk:it/gazzetta_sport",
@@ -7355,7 +7365,7 @@
    "state": null,
    "region": "weurope",
    "img": null,
-   "ok": "2026-12-19"
+   "ok": "2026-12-20"
   },
   {
    "uid": "fp:prima-pagina-la-notizia",
@@ -7456,7 +7466,7 @@
    "state": null,
    "region": "weurope",
    "img": null,
-   "ok": "2026-12-19"
+   "ok": "2026-12-20"
   },
   {
    "uid": "fp:newsletter",
@@ -7673,7 +7683,7 @@
    "uid": "fp:ad-sportwereld",
    "source": "fp",
    "id": "ad-sportwereld",
-   "name": "AD Sportwereld",
+   "name": "AD Sportwereld    Dec 19",
    "country": "Netherlands",
    "state": null,
    "region": "weurope",
@@ -7683,7 +7693,7 @@
    "uid": "fp:algemeen-dagblad",
    "source": "fp",
    "id": "algemeen-dagblad",
-   "name": "Algemeen Dagblad | AD",
+   "name": "Algemeen Dagblad | AD    Dec 19",
    "country": "Netherlands",
    "state": null,
    "region": "weurope",
@@ -7693,7 +7703,7 @@
    "uid": "fp:de-telegraaf",
    "source": "fp",
    "id": "de-telegraaf",
-   "name": "De Telegraaf",
+   "name": "De Telegraaf    Dec 19",
    "country": "Netherlands",
    "state": null,
    "region": "weurope",
@@ -7740,6 +7750,16 @@
    "img": null
   },
   {
+   "uid": "fp:het-parool",
+   "source": "fp",
+   "id": "het-parool",
+   "name": "Het Parool    Dec 19",
+   "country": "Netherlands",
+   "state": null,
+   "region": "weurope",
+   "img": null
+  },
+  {
    "uid": "fp:nrc-handelsblad",
    "source": "fp",
    "id": "nrc-handelsblad",
@@ -7760,10 +7780,20 @@
    "img": null
   },
   {
+   "uid": "fp:trouw",
+   "source": "fp",
+   "id": "trouw",
+   "name": "Trouw    Dec 19",
+   "country": "Netherlands",
+   "state": null,
+   "region": "weurope",
+   "img": null
+  },
+  {
    "uid": "fp:adresseavisen",
    "source": "fp",
    "id": "adresseavisen",
-   "name": "Adresseavisen",
+   "name": "Adresseavisen    Dec 19",
    "country": "Norway",
    "state": null,
    "region": "weurope",
@@ -7793,7 +7823,7 @@
    "uid": "fp:dagbladet",
    "source": "fp",
    "id": "dagbladet",
-   "name": "Dagbladet",
+   "name": "Dagbladet    Dec 19",
    "country": "Norway",
    "state": null,
    "region": "weurope",
@@ -7803,7 +7833,7 @@
    "uid": "fp:dagens-naeringsliv",
    "source": "fp",
    "id": "dagens-naeringsliv",
-   "name": "Dagens N\u00e6ringsliv | DN",
+   "name": "Dagens N\u00e6ringsliv | DN    Dec 19",
    "country": "Norway",
    "state": null,
    "region": "weurope",
@@ -7813,7 +7843,7 @@
    "uid": "fp:dagsavisen",
    "source": "fp",
    "id": "dagsavisen",
-   "name": "Dagsavisen",
+   "name": "Dagsavisen    Dec 19",
    "country": "Norway",
    "state": null,
    "region": "weurope",
@@ -7833,7 +7863,7 @@
    "uid": "fp:faedrelandsvennen",
    "source": "fp",
    "id": "faedrelandsvennen",
-   "name": "F\u00e6drelandsvennen",
+   "name": "F\u00e6drelandsvennen    Dec 19",
    "country": "Norway",
    "state": null,
    "region": "weurope",
@@ -7843,7 +7873,7 @@
    "uid": "fp:klassekampen",
    "source": "fp",
    "id": "klassekampen",
-   "name": "Klassekampen",
+   "name": "Klassekampen    Dec 19",
    "country": "Norway",
    "state": null,
    "region": "weurope",
@@ -7853,7 +7883,7 @@
    "uid": "fp:nationen",
    "source": "fp",
    "id": "nationen",
-   "name": "Nationen",
+   "name": "Nationen    Dec 19",
    "country": "Norway",
    "state": null,
    "region": "weurope",
@@ -7863,7 +7893,7 @@
    "uid": "fp:stavanger-aftenblad",
    "source": "fp",
    "id": "stavanger-aftenblad",
-   "name": "Stavanger Aftenblad",
+   "name": "Stavanger Aftenblad    Dec 19",
    "country": "Norway",
    "state": null,
    "region": "weurope",
@@ -7893,7 +7923,7 @@
    "uid": "fp:correio-da-manha",
    "source": "fp",
    "id": "correio-da-manha",
-   "name": "Correio da Manh\u00e3",
+   "name": "Correio da Manh\u00e3    Dec 19",
    "country": "Portugal",
    "state": null,
    "region": "weurope",
@@ -8008,7 +8038,7 @@
    "state": null,
    "region": "weurope",
    "img": null,
-   "ok": "2026-12-19"
+   "ok": "2026-12-20"
   },
   {
    "uid": "kk:es/20minutos_madrid",
@@ -8019,7 +8049,7 @@
    "state": null,
    "region": "weurope",
    "img": null,
-   "ok": "2026-12-19"
+   "ok": "2026-12-20"
   },
   {
    "uid": "kk:es/20minutos_sevilla",
@@ -8030,7 +8060,7 @@
    "state": null,
    "region": "weurope",
    "img": null,
-   "ok": "2026-12-19"
+   "ok": "2026-12-20"
   },
   {
    "uid": "kk:es/20minutos_valencia",
@@ -8041,7 +8071,7 @@
    "state": null,
    "region": "weurope",
    "img": null,
-   "ok": "2026-12-19"
+   "ok": "2026-12-20"
   },
   {
    "uid": "fp:20-minutos-barcelona",
@@ -8082,7 +8112,7 @@
    "state": null,
    "region": "weurope",
    "img": null,
-   "ok": "2026-12-19"
+   "ok": "2026-12-20"
   },
   {
    "uid": "ff:spa_ara",
@@ -8103,7 +8133,7 @@
    "state": null,
    "region": "weurope",
    "img": null,
-   "ok": "2026-12-19"
+   "ok": "2026-12-20"
   },
   {
    "uid": "fp:as",
@@ -8124,7 +8154,7 @@
    "state": null,
    "region": "weurope",
    "img": null,
-   "ok": "2026-12-19"
+   "ok": "2026-12-20"
   },
   {
    "uid": "kk:es/canarias7",
@@ -8135,7 +8165,7 @@
    "state": null,
    "region": "weurope",
    "img": null,
-   "ok": "2026-12-19"
+   "ok": "2026-12-20"
   },
   {
    "uid": "kk:es/5dias",
@@ -8146,7 +8176,7 @@
    "state": null,
    "region": "weurope",
    "img": null,
-   "ok": "2026-12-19"
+   "ok": "2026-12-20"
   },
   {
    "uid": "kk:es/deia",
@@ -8157,7 +8187,7 @@
    "state": null,
    "region": "weurope",
    "img": null,
-   "ok": "2026-12-16"
+   "ok": "2026-12-20"
   },
   {
    "uid": "fp:diari-de-girona",
@@ -8178,7 +8208,7 @@
    "state": null,
    "region": "weurope",
    "img": null,
-   "ok": "2026-12-19"
+   "ok": "2026-12-20"
   },
   {
    "uid": "fp:diario-cordoba",
@@ -8199,7 +8229,7 @@
    "state": null,
    "region": "weurope",
    "img": null,
-   "ok": "2026-12-19"
+   "ok": "2026-12-20"
   },
   {
    "uid": "kk:es/diario_cordoba",
@@ -8210,7 +8240,7 @@
    "state": null,
    "region": "weurope",
    "img": null,
-   "ok": "2026-12-19"
+   "ok": "2026-12-20"
   },
   {
    "uid": "fp:diario-de-ibiza",
@@ -8231,7 +8261,7 @@
    "state": null,
    "region": "weurope",
    "img": null,
-   "ok": "2026-12-19"
+   "ok": "2026-12-20"
   },
   {
    "uid": "fp:diario-de-mallorca",
@@ -8252,7 +8282,7 @@
    "state": null,
    "region": "weurope",
    "img": null,
-   "ok": "2026-12-19"
+   "ok": "2026-12-20"
   },
   {
    "uid": "kk:es/diario_pontevedra",
@@ -8263,7 +8293,7 @@
    "state": null,
    "region": "weurope",
    "img": null,
-   "ok": "2026-12-19"
+   "ok": "2026-12-20"
   },
   {
    "uid": "kk:es/diario_avila",
@@ -8274,7 +8304,7 @@
    "state": null,
    "region": "weurope",
    "img": null,
-   "ok": "2026-12-19"
+   "ok": "2026-12-20"
   },
   {
    "uid": "kk:es/altoaragon",
@@ -8285,7 +8315,7 @@
    "state": null,
    "region": "weurope",
    "img": null,
-   "ok": "2026-12-19"
+   "ok": "2026-12-20"
   },
   {
    "uid": "kk:es/diariosur",
@@ -8296,7 +8326,7 @@
    "state": null,
    "region": "weurope",
    "img": null,
-   "ok": "2026-12-19"
+   "ok": "2026-12-20"
   },
   {
    "uid": "kk:es/diario_informacion",
@@ -8307,7 +8337,7 @@
    "state": null,
    "region": "weurope",
    "img": null,
-   "ok": "2026-12-19"
+   "ok": "2026-12-20"
   },
   {
    "uid": "kk:es/diario_jaen",
@@ -8318,7 +8348,7 @@
    "state": null,
    "region": "weurope",
    "img": null,
-   "ok": "2026-12-19"
+   "ok": "2026-12-20"
   },
   {
    "uid": "kk:es/diario_palentino",
@@ -8329,7 +8359,7 @@
    "state": null,
    "region": "weurope",
    "img": null,
-   "ok": "2026-12-19"
+   "ok": "2026-12-20"
   },
   {
    "uid": "fp:diario-sur",
@@ -8350,7 +8380,7 @@
    "state": null,
    "region": "weurope",
    "img": null,
-   "ok": "2026-12-19"
+   "ok": "2026-12-20"
   },
   {
    "uid": "kk:es/adelantado_segovia",
@@ -8361,7 +8391,7 @@
    "state": null,
    "region": "weurope",
    "img": null,
-   "ok": "2026-12-19"
+   "ok": "2026-12-20"
   },
   {
    "uid": "fp:el-comercio",
@@ -8382,7 +8412,7 @@
    "state": null,
    "region": "weurope",
    "img": null,
-   "ok": "2026-12-19"
+   "ok": "2026-12-20"
   },
   {
    "uid": "kk:es/elcomercio_gijon",
@@ -8393,7 +8423,7 @@
    "state": null,
    "region": "weurope",
    "img": null,
-   "ok": "2026-12-19"
+   "ok": "2026-12-20"
   },
   {
    "uid": "fp:el-correo",
@@ -8414,7 +8444,7 @@
    "state": null,
    "region": "weurope",
    "img": null,
-   "ok": "2026-12-19"
+   "ok": "2026-12-20"
   },
   {
    "uid": "kk:es/elcorreo_alava",
@@ -8425,7 +8455,7 @@
    "state": null,
    "region": "weurope",
    "img": null,
-   "ok": "2026-12-19"
+   "ok": "2026-12-20"
   },
   {
    "uid": "kk:es/correo_gallego",
@@ -8436,7 +8466,7 @@
    "state": null,
    "region": "weurope",
    "img": null,
-   "ok": "2026-12-19"
+   "ok": "2026-12-20"
   },
   {
    "uid": "fp:el-diario-montanes",
@@ -8467,7 +8497,7 @@
    "state": null,
    "region": "weurope",
    "img": null,
-   "ok": "2026-12-19"
+   "ok": "2026-12-20"
   },
   {
    "uid": "fp:el-dia-tenerife",
@@ -8488,7 +8518,7 @@
    "state": null,
    "region": "weurope",
    "img": null,
-   "ok": "2026-12-19"
+   "ok": "2026-12-20"
   },
   {
    "uid": "kk:es/eldia_valladolid",
@@ -8499,7 +8529,7 @@
    "state": null,
    "region": "weurope",
    "img": null,
-   "ok": "2026-12-19"
+   "ok": "2026-12-20"
   },
   {
    "uid": "fp:el-economista",
@@ -8520,7 +8550,7 @@
    "state": null,
    "region": "weurope",
    "img": null,
-   "ok": "2026-12-19"
+   "ok": "2026-12-20"
   },
   {
    "uid": "kk:es/elfaro_melilla",
@@ -8531,7 +8561,7 @@
    "state": null,
    "region": "weurope",
    "img": null,
-   "ok": "2026-12-19"
+   "ok": "2026-12-20"
   },
   {
    "uid": "kk:es/ideal_jaen",
@@ -8542,7 +8572,7 @@
    "state": null,
    "region": "weurope",
    "img": null,
-   "ok": "2026-12-19"
+   "ok": "2026-12-20"
   },
   {
    "uid": "fp:el-mundo",
@@ -8563,7 +8593,7 @@
    "state": null,
    "region": "weurope",
    "img": null,
-   "ok": "2026-12-19"
+   "ok": "2026-12-20"
   },
   {
    "uid": "fp:el-norte-de-castilla",
@@ -8594,7 +8624,7 @@
    "state": null,
    "region": "weurope",
    "img": null,
-   "ok": "2026-12-19"
+   "ok": "2026-12-20"
   },
   {
    "uid": "fp:el-periodico-de-aragon",
@@ -8625,7 +8655,7 @@
    "state": null,
    "region": "weurope",
    "img": null,
-   "ok": "2026-12-19"
+   "ok": "2026-12-20"
   },
   {
    "uid": "fp:el-periodico-extremadura",
@@ -8646,7 +8676,7 @@
    "state": null,
    "region": "weurope",
    "img": null,
-   "ok": "2026-12-19"
+   "ok": "2026-12-20"
   },
   {
    "uid": "kk:es/progreso",
@@ -8657,7 +8687,7 @@
    "state": null,
    "region": "weurope",
    "img": null,
-   "ok": "2026-12-19"
+   "ok": "2026-12-20"
   },
   {
    "uid": "kk:es/elpueblo_ceuta",
@@ -8668,7 +8698,7 @@
    "state": null,
    "region": "weurope",
    "img": null,
-   "ok": "2026-12-19"
+   "ok": "2026-12-20"
   },
   {
    "uid": "fp:estadio-deportivo",
@@ -8689,7 +8719,7 @@
    "state": null,
    "region": "weurope",
    "img": null,
-   "ok": "2026-12-19"
+   "ok": "2026-12-20"
   },
   {
    "uid": "fp:expansion",
@@ -8720,7 +8750,7 @@
    "state": null,
    "region": "weurope",
    "img": null,
-   "ok": "2026-12-19"
+   "ok": "2026-12-20"
   },
   {
    "uid": "kk:es/heraldo_aragon",
@@ -8731,7 +8761,7 @@
    "state": null,
    "region": "weurope",
    "img": null,
-   "ok": "2026-12-19"
+   "ok": "2026-12-20"
   },
   {
    "uid": "fp:hoy-extremadura",
@@ -8752,7 +8782,7 @@
    "state": null,
    "region": "weurope",
    "img": null,
-   "ok": "2026-12-19"
+   "ok": "2026-12-20"
   },
   {
    "uid": "kk:es/hoy_caceres",
@@ -8763,7 +8793,7 @@
    "state": null,
    "region": "weurope",
    "img": null,
-   "ok": "2026-12-19"
+   "ok": "2026-12-20"
   },
   {
    "uid": "fp:ideal-granada",
@@ -8784,7 +8814,7 @@
    "state": null,
    "region": "weurope",
    "img": null,
-   "ok": "2026-12-19"
+   "ok": "2026-12-20"
   },
   {
    "uid": "fp:informacion-alicante",
@@ -8815,7 +8845,7 @@
    "state": null,
    "region": "weurope",
    "img": null,
-   "ok": "2026-12-19"
+   "ok": "2026-12-20"
   },
   {
    "uid": "fp:la-nueva-espana",
@@ -8836,7 +8866,7 @@
    "state": null,
    "region": "weurope",
    "img": null,
-   "ok": "2026-12-19"
+   "ok": "2026-12-20"
   },
   {
    "uid": "fp:la-opinion-a-coruna",
@@ -8857,7 +8887,7 @@
    "state": null,
    "region": "weurope",
    "img": null,
-   "ok": "2026-12-19"
+   "ok": "2026-12-20"
   },
   {
    "uid": "fp:la-opinion-de-murcia",
@@ -8898,7 +8928,7 @@
    "state": null,
    "region": "weurope",
    "img": null,
-   "ok": "2026-12-19"
+   "ok": "2026-12-20"
   },
   {
    "uid": "fp:la-provincia-las-palmas",
@@ -8929,7 +8959,7 @@
    "state": null,
    "region": "weurope",
    "img": null,
-   "ok": "2026-12-19"
+   "ok": "2026-12-20"
   },
   {
    "uid": "fp:la-rioja",
@@ -8950,7 +8980,7 @@
    "state": null,
    "region": "weurope",
    "img": null,
-   "ok": "2026-12-19"
+   "ok": "2026-12-20"
   },
   {
    "uid": "kk:es/latribuna_ciudadreal",
@@ -8961,7 +8991,7 @@
    "state": null,
    "region": "weurope",
    "img": null,
-   "ok": "2026-12-19"
+   "ok": "2026-12-20"
   },
   {
    "uid": "kk:es/latribuna_cuenca",
@@ -8972,7 +9002,7 @@
    "state": null,
    "region": "weurope",
    "img": null,
-   "ok": "2026-12-19"
+   "ok": "2026-12-20"
   },
   {
    "uid": "kk:es/latribuna_toledo",
@@ -8983,7 +9013,7 @@
    "state": null,
    "region": "weurope",
    "img": null,
-   "ok": "2026-12-19"
+   "ok": "2026-12-20"
   },
   {
    "uid": "ff:spa_lv",
@@ -9014,7 +9044,7 @@
    "state": null,
    "region": "weurope",
    "img": null,
-   "ok": "2026-12-19"
+   "ok": "2026-12-20"
   },
   {
    "uid": "kk:es/laverdad_murcia",
@@ -9025,7 +9055,7 @@
    "state": null,
    "region": "weurope",
    "img": null,
-   "ok": "2026-12-19"
+   "ok": "2026-12-20"
   },
   {
    "uid": "kk:es/lavoz",
@@ -9036,7 +9066,7 @@
    "state": null,
    "region": "weurope",
    "img": null,
-   "ok": "2026-12-19"
+   "ok": "2026-12-20"
   },
   {
    "uid": "kk:es/vozgalicia",
@@ -9047,7 +9077,7 @@
    "state": null,
    "region": "weurope",
    "img": null,
-   "ok": "2026-12-19"
+   "ok": "2026-12-20"
   },
   {
    "uid": "fp:las-provincias",
@@ -9068,7 +9098,7 @@
    "state": null,
    "region": "weurope",
    "img": null,
-   "ok": "2026-12-19"
+   "ok": "2026-12-20"
   },
   {
    "uid": "fp:levante-emv",
@@ -9109,7 +9139,7 @@
    "state": null,
    "region": "weurope",
    "img": null,
-   "ok": "2026-12-19"
+   "ok": "2026-12-20"
   },
   {
    "uid": "kk:es/diario_menorca",
@@ -9120,7 +9150,7 @@
    "state": null,
    "region": "weurope",
    "img": null,
-   "ok": "2026-12-19"
+   "ok": "2026-12-20"
   },
   {
    "uid": "kk:es/mundodeportivo_atletico",
@@ -9131,7 +9161,7 @@
    "state": null,
    "region": "weurope",
    "img": null,
-   "ok": "2026-12-19"
+   "ok": "2026-12-20"
   },
   {
    "uid": "fp:mundo-deportivo",
@@ -9152,7 +9182,7 @@
    "state": null,
    "region": "weurope",
    "img": null,
-   "ok": "2026-12-19"
+   "ok": "2026-12-20"
   },
   {
    "uid": "kk:es/mundodeportivo_gipuzkoa",
@@ -9163,7 +9193,7 @@
    "state": null,
    "region": "weurope",
    "img": null,
-   "ok": "2026-12-19"
+   "ok": "2026-12-20"
   },
   {
    "uid": "kk:es/nortecastilla_palencia",
@@ -9174,7 +9204,7 @@
    "state": null,
    "region": "weurope",
    "img": null,
-   "ok": "2026-12-19"
+   "ok": "2026-12-20"
   },
   {
    "uid": "kk:es/nortecastilla_segovia",
@@ -9185,7 +9215,7 @@
    "state": null,
    "region": "weurope",
    "img": null,
-   "ok": "2026-12-19"
+   "ok": "2026-12-20"
   },
   {
    "uid": "kk:es/nortecastilla_valladolid",
@@ -9196,7 +9226,7 @@
    "state": null,
    "region": "weurope",
    "img": null,
-   "ok": "2026-12-19"
+   "ok": "2026-12-20"
   },
   {
    "uid": "kk:es/nos_diario",
@@ -9207,7 +9237,7 @@
    "state": null,
    "region": "weurope",
    "img": null,
-   "ok": "2026-12-19"
+   "ok": "2026-12-20"
   },
   {
    "uid": "kk:es/periodico_ibiza",
@@ -9218,7 +9248,7 @@
    "state": null,
    "region": "weurope",
    "img": null,
-   "ok": "2026-12-19"
+   "ok": "2026-12-20"
   },
   {
    "uid": "fp:regio7",
@@ -9249,7 +9279,7 @@
    "state": null,
    "region": "weurope",
    "img": null,
-   "ok": "2026-12-19"
+   "ok": "2026-12-20"
   },
   {
    "uid": "fp:sport-es",
@@ -9280,7 +9310,7 @@
    "state": null,
    "region": "weurope",
    "img": null,
-   "ok": "2026-12-19"
+   "ok": "2026-12-20"
   },
   {
    "uid": "fp:aftonbladet",
@@ -9307,6 +9337,16 @@
    "source": "ff",
    "id": "swe_ex",
    "name": "Expressen",
+   "country": "Sweden",
+   "state": null,
+   "region": "weurope",
+   "img": null
+  },
+  {
+   "uid": "fp:expressen",
+   "source": "fp",
+   "id": "expressen",
+   "name": "Expressen    Dec 19",
    "country": "Sweden",
    "state": null,
    "region": "weurope",
@@ -9346,7 +9386,7 @@
    "uid": "fp:svd-naringsliv",
    "source": "fp",
    "id": "svd-naringsliv",
-   "name": "SvD N\u00e4ringsliv",
+   "name": "SvD N\u00e4ringsliv    Dec 19",
    "country": "Sweden",
    "state": null,
    "region": "weurope",
@@ -9376,7 +9416,7 @@
    "uid": "fp:basler-zeitung",
    "source": "fp",
    "id": "basler-zeitung",
-   "name": "Basler Zeitung | BaZ",
+   "name": "Basler Zeitung | BaZ    Dec 19",
    "country": "Switzerland",
    "state": null,
    "region": "weurope",
@@ -9386,7 +9426,7 @@
    "uid": "fp:berner-zeitung",
    "source": "fp",
    "id": "berner-zeitung",
-   "name": "Berner Zeitung | BZ",
+   "name": "Berner Zeitung | BZ    Dec 19",
    "country": "Switzerland",
    "state": null,
    "region": "weurope",
@@ -9406,7 +9446,7 @@
    "uid": "fp:corriere-del-ticino",
    "source": "fp",
    "id": "corriere-del-ticino",
-   "name": "Corriere del Ticino",
+   "name": "Corriere del Ticino    Dec 19",
    "country": "Switzerland",
    "state": null,
    "region": "weurope",
@@ -9416,7 +9456,7 @@
    "uid": "fp:der-bund",
    "source": "fp",
    "id": "der-bund",
-   "name": "Der Bund",
+   "name": "Der Bund    Dec 19",
    "country": "Switzerland",
    "state": null,
    "region": "weurope",
@@ -9436,7 +9476,7 @@
    "uid": "fp:la-regione-svizzera",
    "source": "fp",
    "id": "la-regione-svizzera",
-   "name": "laRegione",
+   "name": "laRegione    Dec 19",
    "country": "Switzerland",
    "state": null,
    "region": "weurope",
@@ -9451,7 +9491,7 @@
    "state": null,
    "region": "weurope",
    "img": null,
-   "ok": "2026-12-19"
+   "ok": "2026-12-20"
   },
   {
    "uid": "fp:le-temps",
@@ -9472,7 +9512,7 @@
    "state": null,
    "region": "weurope",
    "img": null,
-   "ok": "2026-12-19"
+   "ok": "2026-12-20"
   },
   {
    "uid": "fp:neue-zurcher-zeitung",
@@ -9528,7 +9568,7 @@
    "uid": "fp:birmingham-mail",
    "source": "fp",
    "id": "birmingham-mail",
-   "name": "Birmingham Mail",
+   "name": "Birmingham Mail    Dec 19",
    "country": "United Kingdom",
    "state": null,
    "region": "weurope",
@@ -9548,7 +9588,7 @@
    "uid": "fp:burton-mail",
    "source": "fp",
    "id": "burton-mail",
-   "name": "Burton Mail",
+   "name": "Burton Mail    Dec 19",
    "country": "United Kingdom",
    "state": null,
    "region": "weurope",
@@ -9558,7 +9598,7 @@
    "uid": "fp:cambridge-news",
    "source": "fp",
    "id": "cambridge-news",
-   "name": "Cambridge News",
+   "name": "Cambridge News    Dec 19",
    "country": "United Kingdom",
    "state": null,
    "region": "weurope",
@@ -9583,7 +9623,7 @@
    "state": null,
    "region": "weurope",
    "img": null,
-   "ok": "2026-12-19"
+   "ok": "2026-12-20"
   },
   {
    "uid": "kk:uk/daily_mail",
@@ -9594,7 +9634,7 @@
    "state": null,
    "region": "weurope",
    "img": null,
-   "ok": "2026-12-19"
+   "ok": "2026-12-20"
   },
   {
    "uid": "kk:uk/daily_star",
@@ -9605,7 +9645,7 @@
    "state": null,
    "region": "weurope",
    "img": null,
-   "ok": "2026-12-19"
+   "ok": "2026-12-20"
   },
   {
    "uid": "kk:uk/daily_telegraph",
@@ -9616,13 +9656,13 @@
    "state": null,
    "region": "weurope",
    "img": null,
-   "ok": "2026-12-19"
+   "ok": "2026-12-20"
   },
   {
    "uid": "fp:derby-telegraph",
    "source": "fp",
    "id": "derby-telegraph",
-   "name": "Derby Telegraph",
+   "name": "Derby Telegraph    Dec 19",
    "country": "United Kingdom",
    "state": null,
    "region": "weurope",
@@ -9653,7 +9693,7 @@
    "uid": "fp:glasgow-times",
    "source": "fp",
    "id": "glasgow-times",
-   "name": "Glasgow Times",
+   "name": "Glasgow Times    Dec 19",
    "country": "United Kingdom",
    "state": null,
    "region": "weurope",
@@ -9663,7 +9703,7 @@
    "uid": "fp:hull-daily-mail",
    "source": "fp",
    "id": "hull-daily-mail",
-   "name": "Hull Daily Mail",
+   "name": "Hull Daily Mail    Dec 19",
    "country": "United Kingdom",
    "state": null,
    "region": "weurope",
@@ -9673,7 +9713,7 @@
    "uid": "fp:leicester-mercury",
    "source": "fp",
    "id": "leicester-mercury",
-   "name": "Leicester Mercury",
+   "name": "Leicester Mercury    Dec 19",
    "country": "United Kingdom",
    "state": null,
    "region": "weurope",
@@ -9748,7 +9788,7 @@
    "state": null,
    "region": "weurope",
    "img": null,
-   "ok": "2026-12-19"
+   "ok": "2026-12-20"
   },
   {
    "uid": "fp:the-irish-news",
@@ -9764,7 +9804,7 @@
    "uid": "fp:the-journal-newcastle",
    "source": "fp",
    "id": "the-journal-newcastle",
-   "name": "The Journal | Newcastle",
+   "name": "The Journal | Newcastle    Dec 19",
    "country": "United Kingdom",
    "state": null,
    "region": "weurope",
@@ -9789,7 +9829,7 @@
    "state": null,
    "region": "weurope",
    "img": null,
-   "ok": "2026-12-15"
+   "ok": "2026-12-20"
   },
   {
    "uid": "kk:uk/scotsman",
@@ -9800,7 +9840,7 @@
    "state": null,
    "region": "weurope",
    "img": null,
-   "ok": "2026-12-19"
+   "ok": "2026-12-20"
   },
   {
    "uid": "kk:uk/western_mail",
@@ -9811,13 +9851,13 @@
    "state": null,
    "region": "weurope",
    "img": null,
-   "ok": "2026-12-19"
+   "ok": "2026-12-20"
   },
   {
    "uid": "fp:western-mail-wales",
    "source": "fp",
    "id": "western-mail-wales",
-   "name": "Western Mail | Wales",
+   "name": "Western Mail | Wales    Dec 19",
    "country": "United Kingdom",
    "state": null,
    "region": "weurope",
@@ -9852,7 +9892,7 @@
    "state": null,
    "region": "latam",
    "img": null,
-   "ok": "2026-12-19"
+   "ok": "2026-12-20"
   },
   {
    "uid": "kk:ar/la_capital",
@@ -9863,7 +9903,7 @@
    "state": null,
    "region": "latam",
    "img": null,
-   "ok": "2026-12-19"
+   "ok": "2026-12-20"
   },
   {
    "uid": "kk:ar/ar_ancasti",
@@ -9874,7 +9914,7 @@
    "state": null,
    "region": "latam",
    "img": null,
-   "ok": "2026-12-19"
+   "ok": "2026-12-20"
   },
   {
    "uid": "kk:ar/ar_chubut",
@@ -9885,7 +9925,7 @@
    "state": null,
    "region": "latam",
    "img": null,
-   "ok": "2026-12-19"
+   "ok": "2026-12-20"
   },
   {
    "uid": "fp:el-cronista",
@@ -9906,7 +9946,7 @@
    "state": null,
    "region": "latam",
    "img": null,
-   "ok": "2026-12-19"
+   "ok": "2026-12-20"
   },
   {
    "uid": "ff:arg_et",
@@ -9927,7 +9967,7 @@
    "state": null,
    "region": "latam",
    "img": null,
-   "ok": "2026-12-19"
+   "ok": "2026-12-20"
   },
   {
    "uid": "fp:la-nacion",
@@ -9948,7 +9988,7 @@
    "state": null,
    "region": "latam",
    "img": null,
-   "ok": "2026-12-19"
+   "ok": "2026-12-20"
   },
   {
    "uid": "fp:la-voz-del-interior",
@@ -9999,7 +10039,7 @@
    "state": null,
    "region": "latam",
    "img": null,
-   "ok": "2026-12-19"
+   "ok": "2026-12-20"
   },
   {
    "uid": "kk:ar/tiempo_argentino",
@@ -10010,7 +10050,7 @@
    "state": null,
    "region": "latam",
    "img": null,
-   "ok": "2026-12-15"
+   "ok": "2026-12-20"
   },
   {
    "uid": "ff:bra_atarde",
@@ -10041,7 +10081,7 @@
    "state": null,
    "region": "latam",
    "img": null,
-   "ok": "2026-12-19"
+   "ok": "2026-12-20"
   },
   {
    "uid": "ff:bra_diar",
@@ -10062,7 +10102,7 @@
    "state": null,
    "region": "latam",
    "img": null,
-   "ok": "2026-12-19"
+   "ok": "2026-12-20"
   },
   {
    "uid": "ff:bra_dt",
@@ -10093,7 +10133,7 @@
    "state": null,
    "region": "latam",
    "img": null,
-   "ok": "2026-12-19"
+   "ok": "2026-12-20"
   },
   {
    "uid": "kk:br/o_dia",
@@ -10104,7 +10144,7 @@
    "state": null,
    "region": "latam",
    "img": null,
-   "ok": "2026-12-19"
+   "ok": "2026-12-20"
   },
   {
    "uid": "ff:bra_oe",
@@ -10125,7 +10165,7 @@
    "state": null,
    "region": "latam",
    "img": null,
-   "ok": "2026-12-19"
+   "ok": "2026-12-20"
   },
   {
    "uid": "fp:o-globo",
@@ -10167,7 +10207,7 @@
    "state": null,
    "region": "latam",
    "img": null,
-   "ok": "2026-12-19"
+   "ok": "2026-12-20"
   },
   {
    "uid": "ff:chil_em",
@@ -10188,7 +10228,7 @@
    "state": null,
    "region": "latam",
    "img": null,
-   "ok": "2026-12-19"
+   "ok": "2026-12-20"
   },
   {
    "uid": "kk:co/co_elcolombiano",
@@ -10199,7 +10239,7 @@
    "state": null,
    "region": "latam",
    "img": null,
-   "ok": "2026-12-19"
+   "ok": "2026-12-20"
   },
   {
    "uid": "kk:co/co_espectador",
@@ -10210,7 +10250,7 @@
    "state": null,
    "region": "latam",
    "img": null,
-   "ok": "2026-12-19"
+   "ok": "2026-12-20"
   },
   {
    "uid": "kk:co/co_heraldo",
@@ -10221,7 +10261,7 @@
    "state": null,
    "region": "latam",
    "img": null,
-   "ok": "2026-12-19"
+   "ok": "2026-12-20"
   },
   {
    "uid": "ff:col_eu",
@@ -10242,7 +10282,7 @@
    "state": null,
    "region": "latam",
    "img": null,
-   "ok": "2026-12-19"
+   "ok": "2026-12-20"
   },
   {
    "uid": "ff:col_lr",
@@ -10283,7 +10323,7 @@
    "state": null,
    "region": "latam",
    "img": null,
-   "ok": "2026-12-19"
+   "ok": "2026-12-20"
   },
   {
    "uid": "kk:pe/pe_comercio",
@@ -10294,7 +10334,7 @@
    "state": null,
    "region": "latam",
    "img": null,
-   "ok": "2026-12-19"
+   "ok": "2026-12-20"
   },
   {
    "uid": "kk:pe/pe_larazon",
@@ -10305,7 +10345,7 @@
    "state": null,
    "region": "latam",
    "img": null,
-   "ok": "2026-12-17"
+   "ok": "2026-12-20"
   },
   {
    "uid": "kk:pe/pe_republica",
@@ -10316,7 +10356,7 @@
    "state": null,
    "region": "latam",
    "img": null,
-   "ok": "2026-12-19"
+   "ok": "2026-12-20"
   },
   {
    "uid": "kk:pe/pe_libero",
@@ -10327,7 +10367,7 @@
    "state": null,
    "region": "latam",
    "img": null,
-   "ok": "2026-12-19"
+   "ok": "2026-12-20"
   },
   {
    "uid": "kk:uy/uy_elpais",
@@ -10338,7 +10378,7 @@
    "state": null,
    "region": "latam",
    "img": null,
-   "ok": "2026-12-19"
+   "ok": "2026-12-20"
   },
   {
    "uid": "kk:uy/uy_telegrafo",
@@ -10349,7 +10389,7 @@
    "state": null,
    "region": "latam",
    "img": null,
-   "ok": "2026-12-19"
+   "ok": "2026-12-20"
   },
   {
    "uid": "kk:ve/ve_2001",
@@ -10360,7 +10400,7 @@
    "state": null,
    "region": "latam",
    "img": null,
-   "ok": "2026-12-19"
+   "ok": "2026-12-20"
   },
   {
    "uid": "kk:ve/periodiquito",
@@ -10371,13 +10411,13 @@
    "state": null,
    "region": "latam",
    "img": null,
-   "ok": "2026-12-19"
+   "ok": "2026-12-20"
   },
   {
    "uid": "fp:gazeta-panorama",
    "source": "fp",
    "id": "gazeta-panorama",
-   "name": "Gazeta Panorama",
+   "name": "Gazeta Panorama    Dec 19",
    "country": "Albania",
    "state": null,
    "region": "world",
@@ -10387,7 +10427,7 @@
    "uid": "fp:geelong-advertiser",
    "source": "fp",
    "id": "geelong-advertiser",
-   "name": "Geelong Advertiser",
+   "name": "Geelong Advertiser    tomorrow's",
    "country": "Australia",
    "state": null,
    "region": "world",
@@ -10427,7 +10467,7 @@
    "uid": "fp:the-australian",
    "source": "fp",
    "id": "the-australian",
-   "name": "The Australian",
+   "name": "The Australian    tomorrow's",
    "country": "Australia",
    "state": null,
    "region": "world",
@@ -10452,7 +10492,7 @@
    "state": null,
    "region": "world",
    "img": null,
-   "ok": "2026-12-19"
+   "ok": "2026-12-20"
   },
   {
    "uid": "fp:the-canberra-times",
@@ -10488,7 +10528,7 @@
    "uid": "fp:the-guardian-australia",
    "source": "fp",
    "id": "the-guardian-australia",
-   "name": "The Guardian Australia    Dec 18",
+   "name": "The Guardian Australia    tomorrow's",
    "country": "Australia",
    "state": null,
    "region": "world",
@@ -10598,7 +10638,7 @@
    "uid": "fp:global-times",
    "source": "fp",
    "id": "global-times",
-   "name": "Global Times",
+   "name": "Global Times    Dec 19",
    "country": "China",
    "state": null,
    "region": "world",
@@ -10638,7 +10678,7 @@
    "uid": "fp:la-voce-del-popolo",
    "source": "fp",
    "id": "la-voce-del-popolo",
-   "name": "La Voce del popolo",
+   "name": "La Voce del popolo    Dec 19",
    "country": "Croatia",
    "state": null,
    "region": "world",
@@ -10688,7 +10728,7 @@
    "uid": "fp:hong-kong-economic-journal",
    "source": "fp",
    "id": "hong-kong-economic-journal",
-   "name": "Hong Kong Economic Journal",
+   "name": "Hong Kong Economic Journal    Dec 19",
    "country": "Hong Kong",
    "state": null,
    "region": "world",
@@ -10878,7 +10918,7 @@
    "uid": "fp:the-jakarta-post",
    "source": "fp",
    "id": "the-jakarta-post",
-   "name": "The Jakarta Post",
+   "name": "The Jakarta Post    tomorrow's",
    "country": "Indonesia",
    "state": null,
    "region": "world",
@@ -10888,7 +10928,7 @@
    "uid": "fp:haaretz",
    "source": "fp",
    "id": "haaretz",
-   "name": "Haaretz    Dec 18",
+   "name": "Haaretz",
    "country": "Israel",
    "state": null,
    "region": "world",
@@ -10919,16 +10959,6 @@
    "source": "ff",
    "id": "isr_jp",
    "name": "The Jerusalem Post",
-   "country": "Israel",
-   "state": null,
-   "region": "world",
-   "img": null
-  },
-  {
-   "uid": "fp:the-jerusalem-post",
-   "source": "fp",
-   "id": "the-jerusalem-post",
-   "name": "The Jerusalem Post    Dec 18",
    "country": "Israel",
    "state": null,
    "region": "world",
@@ -10998,7 +11028,7 @@
    "uid": "fp:the-jordan-times",
    "source": "fp",
    "id": "the-jordan-times",
-   "name": "The Jordan Times    Dec 18",
+   "name": "The Jordan Times",
    "country": "Jordan",
    "state": null,
    "region": "world",
@@ -11008,7 +11038,7 @@
    "uid": "fp:daily-nation-kenya",
    "source": "fp",
    "id": "daily-nation-kenya",
-   "name": "Daily Nation",
+   "name": "Daily Nation    Dec 19",
    "country": "Kenya",
    "state": null,
    "region": "world",
@@ -11138,7 +11168,7 @@
    "uid": "fp:the-new-zealand-herald",
    "source": "fp",
    "id": "the-new-zealand-herald",
-   "name": "The New Zealand Herald    Dec 18",
+   "name": "The New Zealand Herald    tomorrow's",
    "country": "New Zealand",
    "state": null,
    "region": "world",
@@ -11148,7 +11178,7 @@
    "uid": "fp:the-post-nz",
    "source": "fp",
    "id": "the-post-nz",
-   "name": "The Post | NZ",
+   "name": "The Post | NZ    tomorrow's",
    "country": "New Zealand",
    "state": null,
    "region": "world",
@@ -11168,7 +11198,7 @@
    "uid": "fp:the-press-nz",
    "source": "fp",
    "id": "the-press-nz",
-   "name": "The Press | NZ",
+   "name": "The Press | NZ    tomorrow's",
    "country": "New Zealand",
    "state": null,
    "region": "world",
@@ -11178,7 +11208,7 @@
    "uid": "fp:the-southland-times-nz",
    "source": "fp",
    "id": "the-southland-times-nz",
-   "name": "The Southland Times",
+   "name": "The Southland Times    tomorrow's",
    "country": "New Zealand",
    "state": null,
    "region": "world",
@@ -11198,7 +11228,7 @@
    "uid": "fp:daily-trust",
    "source": "fp",
    "id": "daily-trust",
-   "name": "Daily Trust",
+   "name": "Daily Trust    Dec 19",
    "country": "Nigeria",
    "state": null,
    "region": "world",
@@ -11258,7 +11288,7 @@
    "uid": "fp:the-daily-times-nigeria",
    "source": "fp",
    "id": "the-daily-times-nigeria",
-   "name": "The Daily Times (Nigeria)",
+   "name": "The Daily Times (Nigeria)    Dec 19",
    "country": "Nigeria",
    "state": null,
    "region": "world",
@@ -11398,7 +11428,7 @@
    "uid": "fp:fakt",
    "source": "fp",
    "id": "fakt",
-   "name": "Fakt",
+   "name": "Fakt    Dec 19",
    "country": "Poland",
    "state": null,
    "region": "world",
@@ -11408,7 +11438,7 @@
    "uid": "fp:gazeta-wyborcza",
    "source": "fp",
    "id": "gazeta-wyborcza",
-   "name": "Gazeta Wyborcza",
+   "name": "Gazeta Wyborcza    Dec 19",
    "country": "Poland",
    "state": null,
    "region": "world",
@@ -11448,7 +11478,7 @@
    "uid": "fp:super-express",
    "source": "fp",
    "id": "super-express",
-   "name": "Super Express",
+   "name": "Super Express    Dec 19",
    "country": "Poland",
    "state": null,
    "region": "world",
@@ -11518,7 +11548,7 @@
    "uid": "fp:romania-libera",
    "source": "fp",
    "id": "romania-libera",
-   "name": "Romania Libera    Dec 17",
+   "name": "Romania Libera    tomorrow's",
    "country": "Romania",
    "state": null,
    "region": "world",
@@ -11568,7 +11598,7 @@
    "uid": "fp:the-business-times",
    "source": "fp",
    "id": "the-business-times",
-   "name": "The Business Times | Singapore",
+   "name": "The Business Times | Singapore    Dec 19",
    "country": "Singapore",
    "state": null,
    "region": "world",
@@ -11608,7 +11638,7 @@
    "uid": "fp:primorske-novice",
    "source": "fp",
    "id": "primorske-novice",
-   "name": "Primorske Novice",
+   "name": "Primorske Novice    Dec 19",
    "country": "Slovenia",
    "state": null,
    "region": "world",
@@ -11633,7 +11663,7 @@
    "state": null,
    "region": "world",
    "img": null,
-   "ok": "2026-12-19"
+   "ok": "2026-12-20"
   },
   {
    "uid": "fp:business-day-za",
@@ -11714,7 +11744,7 @@
    "state": null,
    "region": "world",
    "img": null,
-   "ok": "2026-12-19"
+   "ok": "2026-12-20"
   },
   {
    "uid": "ff:saf_tm",
@@ -11795,7 +11825,17 @@
    "state": null,
    "region": "world",
    "img": null,
-   "ok": "2026-12-19"
+   "ok": "2026-12-20"
+  },
+  {
+   "uid": "fp:dong-a-ilbo",
+   "source": "fp",
+   "id": "dong-a-ilbo",
+   "name": "Dong-A Ilbo    tomorrow's",
+   "country": "South Korea",
+   "state": null,
+   "region": "world",
+   "img": null
   },
   {
    "uid": "ff:skor_jai",
@@ -11996,7 +12036,7 @@
    "state": null,
    "region": "world",
    "img": null,
-   "ok": "2026-12-19"
+   "ok": "2026-12-20"
   },
   {
    "uid": "ff:tur_yen",
@@ -12062,7 +12102,7 @@
    "uid": "fp:viet-nam-news",
    "source": "fp",
    "id": "viet-nam-news",
-   "name": "Viet Nam News",
+   "name": "Viet Nam News    Dec 19",
    "country": "Vietnam",
    "state": null,
    "region": "world",
